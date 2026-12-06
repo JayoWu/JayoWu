@@ -21,12 +21,12 @@ Building at the intersection of computer graphics, spatial intelligence, GPU com
 
 ## Technical Stack
 
-- **Languages:** C++, Python, JavaScript, Slang
-- **Graphics:** Vulkan, OpenGL, GPU Compute
+- **Languages:** C++, Python
+- **Graphics:** Vulkan, GPU Compute
 - **3D Vision:** Gaussian Splatting, SfM, MVS, Multi-view Reconstruction
-- **Compression:** AV1, Quantization, Temporal Coding, Entropy Coding
-- **AI Systems:** LLMs, AI Agents, MCP, Agent Harnesses
-- **Exploring:** Metal, WebGPU, Spatial AI
+- **Compression:** AV1, Quantization, Temporal Coding,
+- **AI Systems:** Agents, MCP
+- **Exploring:** Spatial AI
 
 ## Research Interests
 
