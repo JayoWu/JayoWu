@@ -1,6 +1,7 @@
 # Jayo Wu
 
-I work on 3D/4D Gaussian Splatting, GPU rendering, and spatial data compression. I also build AI tools for technical workflows.
+I work on 3D/4D Gaussian Splatting, GPU rendering, and spatial data compression. 
+todo : AI tools for technical workflows.
 
 ## Selected Projects
 
