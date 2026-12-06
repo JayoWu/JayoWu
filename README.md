@@ -4,8 +4,8 @@ I work on 3D/4D Gaussian Splatting, GPU rendering, and spatial data compression.
 
 ## Selected Projects
 
-- **[Splatshop](https://github.com/1523369326/Splatshop).** My fork of a CUDA Gaussian Splatting editor adds mixed 3D/4D scenes, TSOG playback, and Camera Studio.
-- **[chrome-translator](https://github.com/1523369326/chrome-translator).** A bilingual browser extension for reading technical content, based on KISS Translator.
+- **[Splatshop](https://github.com/JayoWu/Splatshop).** My fork of a CUDA Gaussian Splatting editor adds mixed 3D/4D scenes, TSOG playback, and Camera Studio.
+- **[chrome-translator](https://github.com/JayoWu/chrome-translator).** A bilingual browser extension for reading technical content, based on KISS Translator.
 
 ## Current Work
 
