@@ -1,43 +1,12 @@
 # Hi, I'm FeiNiao
 
-**3D Graphics & AI Systems Engineer**
-
-Building at the intersection of computer graphics, spatial intelligence, GPU computing, and AI systems.
-
-## Current Focus
-
-- **3D/4D Gaussian Splatting** — Reconstruction, real-time rendering, dynamic scenes, and volumetric video.
-- **Graphics & GPU Systems** — Vulkan, GPU computing, rendering pipelines, and cross-platform performance optimization.
-- **Spatial Data Compression** — Gaussian representation, temporal compression, quantization, and efficient encoding and decoding.
-- **AI Agents & Harness Engineering** — Exploring autonomous research agents, tool orchestration, context management, and developer workflows.
-- **Spatial AI** — Exploring the integration of foundation models and 3D/4D content generation.
+I work on 3D/4D Gaussian Splatting, GPU rendering, and spatial data compression. I also build AI tools for technical workflows.
 
 ## Selected Projects
 
-| Project | Description |
-|---|---|
-| [4d-format](https://github.com/1523369326/4d-format) | Experimental AV1-based 4DGS compression, temporal coding, and codec benchmarking. |
-| [chrome-translator](https://github.com/1523369326/chrome-translator) | AI-powered bilingual translation and technical reading tools, based on KISS Translator. |
+- **[Splatshop](https://github.com/1523369326/Splatshop).** My fork of a CUDA Gaussian Splatting editor adds mixed 3D/4D scenes, TSOG playback, and Camera Studio.
+- **[chrome-translator](https://github.com/1523369326/chrome-translator).** A bilingual browser extension for reading technical content, based on KISS Translator.
 
-## Technical Stack
+## Current Work
 
-- **Languages:** C++, Python
-- **Graphics:** Vulkan, GPU Compute
-- **3D Vision:** Gaussian Splatting, SfM, MVS, Multi-view Reconstruction
-- **Compression:** AV1, Quantization, Temporal Coding,
-- **AI Systems:** Agents, MCP
-- **Exploring:** Spatial AI
-
-## Research Interests
-
-I'm interested in turning research ideas into practical, efficient, and reproducible engineering systems, particularly in:
-
-- Real-time 3D/4D rendering
-- GPU architecture-aware optimization
-- Efficient spatial and temporal representations
-- AI-native developer tools
-- Autonomous technical research systems
-
----
-
-From research to real-world engineering.
+**4d-format** explores AV1-based compression for dynamic Gaussian scenes, with a focus on temporal coding and codec benchmarking.
