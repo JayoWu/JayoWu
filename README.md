@@ -1,4 +1,4 @@
-# Hi, I'm FeiNiao
+# Jayo Wu
 
 I work on 3D/4D Gaussian Splatting, GPU rendering, and spatial data compression. I also build AI tools for technical workflows.
 
